@@ -1,7 +1,7 @@
 // Supabase setup: replace these placeholders with your project URL and anon/publishable key.
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
-const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
+const SUPABASE_URL = "https://xzdvkuylttnitlbndtbr.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_8O7TnhDFXtwVwTVTaSS9oQ_nPGlanbT";
+const configured = SUPABASE_URL.startsWith("https://xzdvkuylttnitlbndtbr.supabase.co") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
 const $ = id => document.getElementById(id);
 let db = null, user = null, authMode = "login", realtime = null;
 
