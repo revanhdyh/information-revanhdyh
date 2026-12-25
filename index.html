@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4faff">
+<title>Information Revanhdyh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home">✦ Revanhdyh</a>
+  <nav>
+    <a href="#home">Home</a><a href="#links">Links</a><a href="#contact">Contact</a>
+    <button id="openCommunityTop" class="nav-button">Community</button><a href="#products">Products</a>
+  </nav>
+</header>
+
+<main class="container">
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">PERSONAL WEBSITE / DEVELOPER PROFILE</p>
+    <h1>Information<br><span>Revanhdyh</span></h1>
+    <h3>Developer · Creator · Open Source</h3>
+    <p class="quote">✦ “Keep Coding, Keep Sharing, Keep Growing.”</p>
+  </div>
+  <div class="hero-art" aria-label="Dekorasi bintang biru"><div class="star">✦</div><div class="orbit"></div><span>REVANHDYH</span></div>
+</section>
+
+<section class="section" id="links">
+  <div class="section-title"><span>↗</span><div><h2>Quick Links</h2><p>Akses repository dan channel Revanhdyh.</p></div></div>
+  <div class="link-grid">
+    <a class="tile" href="https://github.com/revanhdyh" target="_blank" rel="noopener"><b>⌘ GitHub</b><small>Open Source Profile</small></a>
+    <a class="tile" href="https://github.com/revanhdyh/baileys" target="_blank" rel="noopener"><b>◈ Baileys Repository</b><small>Repository Baileys Revanhdyh</small></a>
+    <a class="tile" href="https://github.com/revanhdyh/base-bot" target="_blank" rel="noopener"><b>〈〉 Base Bot Type Case</b><small>Base bot / case</small></a>
+    <a class="tile" href="https://github.com/revanhdyh/base-botplugin" target="_blank" rel="noopener"><b>✣ Type Plugin</b><small>Plugin collection</small></a>
+    <a class="tile" href="https://linkwa" target="_blank" rel="noopener"><b>◉ WhatsApp Channel</b><small>Channel WhatsApp</small></a>
+    <a class="tile" href="https://t.me/revanbaileys" target="_blank" rel="noopener"><b>➤ Telegram Channel</b><small>Channel Telegram</small></a>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="section-title"><span>◎</span><div><h2>Contact</h2><p>Hubungi Revan melalui platform berikut.</p></div></div>
+  <div class="contact-grid">
+    <a class="contact-card" href="https://t.me/revanhdyh" target="_blank" rel="noopener"><span>➤</span><b>Telegram</b><small>@revanhdyh</small></a>
+    <a class="contact-card" href="https://wa.me/628360490566" target="_blank" rel="noopener"><span>◉</span><b>WhatsApp</b><small>+62 836-0490-566</small></a>
+    <a class="contact-card" href="https://instagram.com/revanhdyh_" target="_blank" rel="noopener"><span>◎</span><b>Instagram</b><small>@revanhdyh_</small></a>
+    <a class="contact-card" href="https://tiktok.com/@revanstore_" target="_blank" rel="noopener"><span>♪</span><b>TikTok</b><small>@revanstore_</small></a>
+    <a class="contact-card" href="#" data-placeholder><span>▶</span><b>YouTube</b><small>Revanhdyh</small></a>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="section-title"><span>◇</span><div><h2>Produk Rekomendasi</h2><p>Aplikasi dan proyek pilihan Revanhdyh.</p></div></div>
+  <article class="product-card">
+    <div class="poster poster-image-wrap">
+      <!-- SETTING POSTER: ganti URL di src dengan link gambar JPG/PNG milikmu. -->
+      <img id="productPosterImage" class="product-poster-image"
+           src="https://placehold.co/700x900/17164d/ffffff.jpg?text=Apps+Bug+Payload+Executive"
+           alt="Poster Apps Bug Payload Executive"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="poster-fallback" style="display:none">
+        <div class="poster-glow">✦</div><div class="poster-label">REVANHDYH PROJECT</div>
+        <div class="poster-title">APPS BUG<br><strong>PAYLOAD</strong><br>EXECUTIVE</div>
+        <div class="poster-bottom">APPLICATION POSTER</div>
+      </div>
+    </div>
+    <div class="product-info"><span class="product-tag">RECOMMENDED APP</span><h3>Apps Bug Payload Executive</h3>
+      <p>Informasi aplikasi rekomendasi Revanhdyh. Tambahkan deskripsi resmi, fitur, dan tautan aplikasi sebelum dipublikasikan.</p>
+      <ul><li>Informasi aplikasi</li><li>Poster produk</li><li>Tautan resmi dapat ditambahkan</li></ul>
+      <a class="button" href="#" data-placeholder>Detail Produk ↗</a>
+    </div>
+  </article>
+</section>
+</main>
+
+<footer><div class="footer-star">✦</div><h2>Revanhdyh</h2><p>Thanks for visiting my website!</p><small>© 2026 REVAN HIDAYAH</small></footer>
+
+<button id="communityBubble" class="community-bubble" aria-label="Buka Revan Community" title="Revan Community">☰</button>
+
+<aside id="communityPanel" class="community-panel" aria-label="Revan Community" aria-hidden="true">
+  <div class="community-head"><div><b>✦ Revan Community</b><small id="communityStatus">Public chat preview</small></div><button id="closeCommunity" aria-label="Tutup">×</button></div>
+  <div id="messages" class="messages"><p class="empty">Memuat chat komunitas…</p></div>
+  <div id="guestHint" class="guest-hint">Kamu bisa melihat chat sebagai pengunjung. Untuk ikut berdiskusi, silakan login atau buat akun.</div>
+  <form id="messageForm" class="message-form"><input id="messageInput" maxlength="1000" placeholder="Login untuk mengirim pesan…" disabled><button id="sendButton" disabled>Kirim</button></form>
+  <div class="auth-actions"><button id="loginOpen" class="button secondary">Login</button><button id="signupOpen" class="button">Buat Akun</button><button id="logoutBtn" class="text-button hidden">Logout</button></div>
+</aside>
+
+<div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+ <div class="modal-card"><button id="authClose" class="modal-close" aria-label="Tutup">×</button>
+  <p class="eyebrow">REVAN COMMUNITY ACCOUNT</p><h2 id="authTitle">Login</h2>
+  <form id="authForm"><label id="usernameLabel" class="hidden" for="username">Username</label><input id="username" class="hidden" maxlength="24" placeholder="Username (3–24 karakter)">
+  <label for="email">Email</label><input id="email" type="email" required placeholder="nama@email.com">
+  <label for="password">Password</label><input id="password" type="password" minlength="8" required placeholder="Minimal 8 karakter">
+  <button id="authSubmit" class="button full" type="submit">Login</button><p id="authMessage" class="status" aria-live="polite"></p></form>
+  <p class="switch-auth"><span id="switchText">Belum punya akun?</span> <button id="switchAuth" class="text-button">Buat akun</button></p>
+ </div>
+</div>
+</body></html>
